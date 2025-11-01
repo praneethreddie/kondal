@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flappy Bird — Basic</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <canvas id="game" width="400" height="600" aria-label="Flappy Bird Game"></canvas>
+      <!-- End screen overlay shown before level completion -->
+      <div id="endScreen" aria-hidden="true">
+        <div class="end-card">
+          <h2>End</h2>
+          <p>Score: <span id="endScore">0</span> / <span id="endTarget">0</span></p>
+          <button id="endContinue" type="button">Continue</button>
+        </div>
+      </div>
+      <video id="levelVideo" playsinline preload="auto"></video>
+    </div>
+    <script src="script.js" defer></script>
+  </body>
+</html>
